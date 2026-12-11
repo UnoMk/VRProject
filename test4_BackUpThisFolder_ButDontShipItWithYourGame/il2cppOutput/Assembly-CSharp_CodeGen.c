@@ -1,0 +1,96 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void MicrophoneDetector_get_IsSpeaking_m3CEFDA3F8CD9581CC3440B79F97133DC39936D8A (void);
+extern void MicrophoneDetector_set_IsSpeaking_m06C17B0349DDA39D7204CEE1B9A8346E2DA67F71 (void);
+extern void MicrophoneDetector_Start_mC790344BFDDA129670DB16934E433572306CDEDF (void);
+extern void MicrophoneDetector_StartMicrophone_m16853BCB97EE00B5CAFF435FFA7C82AAD5512093 (void);
+extern void MicrophoneDetector_Update_mC0A410F9354F1158CA02DF00C439F428CC462507 (void);
+extern void MicrophoneDetector__ctor_m9DB49BE63A704D9C46E457B0A8BD52A4AAF5AD74 (void);
+extern void U3CStartMicrophoneU3Ed__8__ctor_m73F98A7C907F34549478E515AD1839139B7C6704 (void);
+extern void U3CStartMicrophoneU3Ed__8_System_IDisposable_Dispose_m67421093F33C7574042E23FB970FB51C26E3FC57 (void);
+extern void U3CStartMicrophoneU3Ed__8_MoveNext_mA053630EBEE05B33D3137D372EC0BEA4874A009A (void);
+extern void U3CStartMicrophoneU3Ed__8_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m46E30C0200D42FA36F254FC011CA45CD45FBFF26 (void);
+extern void U3CStartMicrophoneU3Ed__8_System_Collections_IEnumerator_Reset_mC525B53E0EA6901CD1B3735713EC90508E2CD401 (void);
+extern void U3CStartMicrophoneU3Ed__8_System_Collections_IEnumerator_get_Current_mD81DF016BD5CEB986F44DDD91A12B85342331F46 (void);
+extern void PresentationManager_Update_mF9AC578F55FA01A527A38CD76AF9E83C5D920D4E (void);
+extern void PresentationManager_StartPresentation_mE0BAD869C3DA635CD1164E884516F4D468B80C1F (void);
+extern void PresentationManager_EndPresentation_m4DA6F959E1BA559AD8D6340556999C78D3E9BD44 (void);
+extern void PresentationManager_FormatTime_mB9836DAEEA894506EBEB3AA6D3E47D68DB34321C (void);
+extern void PresentationManager_CheckControllerInput_mCBF4E5A9E007C1935555C317970E12A8517D5F2D (void);
+extern void PresentationManager__ctor_m3E5D758196E12C6FD9A790DECE25C4DC6BCE2942 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
+static Il2CppMethodPointer s_methodPointers[20] = 
+{
+	MicrophoneDetector_get_IsSpeaking_m3CEFDA3F8CD9581CC3440B79F97133DC39936D8A,
+	MicrophoneDetector_set_IsSpeaking_m06C17B0349DDA39D7204CEE1B9A8346E2DA67F71,
+	MicrophoneDetector_Start_mC790344BFDDA129670DB16934E433572306CDEDF,
+	MicrophoneDetector_StartMicrophone_m16853BCB97EE00B5CAFF435FFA7C82AAD5512093,
+	MicrophoneDetector_Update_mC0A410F9354F1158CA02DF00C439F428CC462507,
+	MicrophoneDetector__ctor_m9DB49BE63A704D9C46E457B0A8BD52A4AAF5AD74,
+	U3CStartMicrophoneU3Ed__8__ctor_m73F98A7C907F34549478E515AD1839139B7C6704,
+	U3CStartMicrophoneU3Ed__8_System_IDisposable_Dispose_m67421093F33C7574042E23FB970FB51C26E3FC57,
+	U3CStartMicrophoneU3Ed__8_MoveNext_mA053630EBEE05B33D3137D372EC0BEA4874A009A,
+	U3CStartMicrophoneU3Ed__8_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m46E30C0200D42FA36F254FC011CA45CD45FBFF26,
+	U3CStartMicrophoneU3Ed__8_System_Collections_IEnumerator_Reset_mC525B53E0EA6901CD1B3735713EC90508E2CD401,
+	U3CStartMicrophoneU3Ed__8_System_Collections_IEnumerator_get_Current_mD81DF016BD5CEB986F44DDD91A12B85342331F46,
+	PresentationManager_Update_mF9AC578F55FA01A527A38CD76AF9E83C5D920D4E,
+	PresentationManager_StartPresentation_mE0BAD869C3DA635CD1164E884516F4D468B80C1F,
+	PresentationManager_EndPresentation_m4DA6F959E1BA559AD8D6340556999C78D3E9BD44,
+	PresentationManager_FormatTime_mB9836DAEEA894506EBEB3AA6D3E47D68DB34321C,
+	PresentationManager_CheckControllerInput_mCBF4E5A9E007C1935555C317970E12A8517D5F2D,
+	PresentationManager__ctor_m3E5D758196E12C6FD9A790DECE25C4DC6BCE2942,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
+};
+static const int32_t s_InvokerIndices[20] = 
+{
+	14597,
+	11193,
+	15012,
+	14801,
+	15012,
+	15012,
+	11328,
+	15012,
+	14597,
+	14801,
+	15012,
+	14801,
+	15012,
+	15012,
+	15012,
+	9758,
+	15012,
+	15012,
+	26138,
+	15012,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	20,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
