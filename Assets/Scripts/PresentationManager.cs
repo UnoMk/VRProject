@@ -14,6 +14,7 @@ public class PresentationManager : MonoBehaviour
 
     public TMP_Text resultsText;
     public GameObject resultsCanvas;
+    public GameObject demoScriptCanvas;
 
     public MicrophoneDetector microphoneDetector;
     public AudioSource crowdAudio;
@@ -48,6 +49,7 @@ public class PresentationManager : MonoBehaviour
     public void StartPresentation()
     {
         resultsCanvas.SetActive(false);
+        demoScriptCanvas.SetActive(true);
 
         presentationTime = 0f;
         isPresenting = true;
@@ -81,6 +83,7 @@ public class PresentationManager : MonoBehaviour
             "Speaking Time: " + FormatTime(speakingTime) + "\n\n" +
             "Silence Time: " + FormatTime(silenceTime);
 
+        demoScriptCanvas.SetActive(false);
         resultsCanvas.SetActive(true);
 
         Debug.Log("Presentation Ended!");
