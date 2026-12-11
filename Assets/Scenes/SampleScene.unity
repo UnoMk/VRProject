@@ -1571,7 +1571,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &391941935
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4899,21 +4899,21 @@ MonoBehaviour:
 
 
     Using the Meta Quest
-    2, users can move and look around the environment.
+    2, users can move and look around the environment, as well as grab and interact
+    with objects.
 
 
-    Users can use controller
-    input to start the presentation by pressing the A button and they can end it
-    by pressing B.
+    Users can use controller input to start the presentation
+    by pressing the A button and they can end it by pressing B.
 
 
-    The application uses microphone input to detect when the
-    user is speaking. It tracks the total presentation time, speaking time and silence
-    time.
+    The application
+    uses microphone input to detect when the user is speaking. It tracks the total
+    presentation time, speaking time and silence time.
 
 
-    Once the presentation is finished, the user can view these statistics
-    and reflect on their delivery.
+    Once the presentation
+    is finished, the user can view the data being tracked.
 
 
 
@@ -5699,7 +5699,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72ed4bed4de70fd46b7104163ddf34b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MicrophoneDetector
-  speakingThreshold: 0.02
+  speakingThreshold: 0.005
 --- !u!4 &1931591643
 Transform:
   m_ObjectHideFlags: 0
